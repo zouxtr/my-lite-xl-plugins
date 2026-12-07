@@ -22,7 +22,7 @@ local DocView = require "core.docview"
 
 config.plugins.build = common.merge({
   -- key binding that triggers a build
-  keymap = "ctrl+s",
+  keymap = "f7",
   -- kill the compiler after this many milliseconds
   timeout_ms = 15000,
   -- save the current document before building so diagnostics match the buffer
